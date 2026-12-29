@@ -1,0 +1,4 @@
+interface:
+  display_name: "H3 视频提示词与导演台打包"
+  short_description: "把剧本与参考素材整理为逐段视频提示词，校验并打包导演台合集"
+  default_prompt: "使用 $h3-video-prompt-v3 按剧本编写逐段提示词，按槽位整理素材，生成可解压导入导演台的合集。"
